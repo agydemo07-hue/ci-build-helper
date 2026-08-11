@@ -1,0 +1,4 @@
+[project]
+name = "ci-build-helper"
+version = "0.1.0"
+description = "Internal CI build helper"
